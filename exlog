@@ -2,6 +2,17 @@
 # vim: syntax=python ts=2 tw=79 et sw=2 sts=2:
 # license: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
+# Take a recovery squat day on Wednesday.
+
+2026-11-23 (Monday) # I need to eat more. Always hungry on this program.
+  squat:
+    135, 225, 315x1, 365x5@(6,7,7.5) # Heavy enough that I'm worried about it.
+  bench:
+    135, 245x5@(5.5,5,5.5)
+  romanian deadlift: # Lightheaded when starting.
+    135, 225x3 # Strong, but something twanged in my left calf. Done for safety.
+      # Very lightheaded after this, I really need to eat a lot more.
+
 2026-11-20 (Friday)
   squat:
     135, 225, 315x1, 355x5@(5,6,7)
