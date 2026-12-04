@@ -2,6 +2,17 @@
 # vim: syntax=python ts=2 tw=79 et sw=2 sts=2:
 # license: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
+2026-12-04 (Friday) # Very low energy today.
+  squat: # +5
+    135, 225, 315x1, 365x1
+    380x5@(5.5,5.5,5.5)
+  press:
+    95, 135x1
+    140x5@(5,6,5)
+  romanian deadlift: # + 20
+    135, 225x3, 315x1, 365x1
+    385x5@5
+
 2026-12-02 (Wednesday) # Recovery day.
   safety bar squat:
     155, 245x5@(2,2)
@@ -14,7 +25,7 @@
     135, 225, 315x1
     375x5@(5.5,6,7)
   press: # +5
-    95, 135x5@(5,5.5,)
+    95, 135x5@(5,5.5,6)
   # Very tired. I want more of a rest before DLs.
 
 2026-11-27 (Friday)
