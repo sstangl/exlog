@@ -2,6 +2,18 @@
 # vim: syntax=python ts=2 tw=79 et sw=2 sts=2:
 # license: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
+2026-12-11 (Friday)
+  squat: # +5
+    135, 225, 315x1, 365x1
+    390x5@(5,6,6.5)
+  bench: # +5
+    135, 225, 245x1
+    265x5@(5,5,)
+  romanian deadlift: # + 20
+    135, 225x3, 315x1, 365x1
+    405x4@5 # Grip opening.
+    405x1 # To complete the five after a short break.
+
 2026-12-09 (Wednesday) # After cardio, so a bit tired.
   safety bar squat:
     155, 265x5@(3,2) # ~70% of Monday's weight.
