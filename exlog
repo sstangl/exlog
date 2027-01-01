@@ -2,6 +2,17 @@
 # vim: syntax=python ts=2 tw=79 et sw=2 sts=2:
 # license: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
+2027-01-01 (Friday) # TM Heavy Day
+  squat: # +5
+    135, 225, 315x1, 365x1
+    410x5@7 # No problem!
+  press: # 6 reps, rotating rep ranges.
+    95, 135x1
+    147.5x6@(7.5,7,8)
+  romanian deadlift w/straps: # +10, to keep ahead of squat.
+    135, 225x3, 315x1, 405x1 # Without straps. Just fine.
+    425x5@6.5
+
 2026-12-30 (Wednesday) # TM Light Day
   safety bar squat: # 75% of Monday's weight.
     155, 245x1, 275x5@(3,3) # Felt good, did some speed reps.
